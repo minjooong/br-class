@@ -1,0 +1,36 @@
+import turtle
+t = turtle.Turtle()
+
+length = 50
+t.fd(length)
+t.lt(120)
+t.fd(length)
+t.lt(120)
+t.fd(length)
+t.lt(120)
+
+# 변수 사용 이유
+# 1. 데이터 재사용
+# 2. 코드의 가독성
+
+# 크기가 200인 삼각형 그리기
+t.fd(200)
+t.rt(120)
+t.fd(200)
+t.rt(120)
+t.fd(200)
+t.rt(120)
+
+# 띄어서 직선 그리기
+t.fd(100)
+t.lt(90)
+t.penup()
+t.fd(50)
+t.pendown()
+t.fd(50)
+t.rt(90)
+t.fd(100)
+
+# (추가) 반지름이 50인 원 그리기
+radius = 50
+t.circle(radius)
