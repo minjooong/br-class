@@ -1,0 +1,21 @@
+import turtle
+t = turtle.Turtle()
+t.shape("turtle")
+t.pensize(3)
+
+# 1. 오각형
+t.pencolor("red")
+for _ in range(5):
+    t.fd(100)
+    t.rt(72)
+
+# 2. . 별
+t.penup()
+t.fd(150)
+t.pendown()
+t.pencolor("orange")
+for _ in range(5):
+    t.fd(100)
+    t.rt(144)
+
+turtle.done()
